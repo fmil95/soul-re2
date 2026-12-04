@@ -1,4 +1,4 @@
-# Legacy of Kain: Soul Reaver 2 Decompile (PS2) 
+# Legacy of Kain: Soul Reaver 2 Decompile 
 
 ![Game Cover](https://i.imgur.com/Q5gAoB1.png)
 
